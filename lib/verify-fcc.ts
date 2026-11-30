@@ -26,7 +26,7 @@ export async function loadCertifiedPublicSummary(
   const fcc = await prisma.fCC.findFirst({
     where: {
       status: FccStatus.certified,
-      OR: [{ certificateNumber: id }, { id }],
+      OR: [{ certificateNumber: id }, { workOrder: { code: id } }, { id }],
     },
     include: {
       workOrder: {

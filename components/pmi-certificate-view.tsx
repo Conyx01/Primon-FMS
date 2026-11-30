@@ -79,7 +79,7 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
     certified && Boolean(sigFum?.signerName && PRINCE_CHIWALO.test(sigFum.signerName));
 
   const certDate = wo.certifiedAt ? fmt(wo.certifiedAt) : "—";
-  const certNumberDisplay = wo.certificateNumber || wo.code;
+  const certNumberDisplay = wo.code || wo.certificateNumber;
 
   // Day 0 tobacco temperature
   const day0ProductTemp = day0?.productTemp != null ? day0.productTemp : null;

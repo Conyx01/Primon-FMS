@@ -135,7 +135,13 @@ export default function PortalWorkOrderPage({ params }: { params: { id: string }
           {wo.status === "certified" && (
             <DownloadCertificateButton
               targetRef={sheetRef}
-              filename={certificateFilename(wo.certificateNumber, wo.code, selectedTemplate)}
+              filename={certificateFilename(
+                selectedTemplate === "pmi_crest" || selectedTemplate === "primon_logo"
+                  ? wo.code
+                  : wo.certificateNumber,
+                wo.code,
+                selectedTemplate
+              )}
               label={
                 selectedTemplate === "pmi_crest"
                   ? "Download PMI (PMI Crest) PDF"

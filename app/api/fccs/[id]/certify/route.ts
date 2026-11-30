@@ -5,6 +5,7 @@ import { FccStatus, NotificationChannel, Role, SignatureRole } from "@prisma/cli
 import { verificationUrl } from "@/lib/verify-url";
 import { emailFccCertified } from "@/lib/notify-email";
 import { canCertifyGasReadings, REQUIRED_CONSECUTIVE_LETHAL_DAYS } from "@/lib/successful-days";
+import { isPmiShippingInstructions } from "@/lib/pmi";
 
 const REQUIRED_ROLES: SignatureRole[] = [
   SignatureRole.supervising_fumigator,
@@ -116,7 +117,10 @@ export async function POST(
     }
 
     const year = new Date().getFullYear();
-    const certificateNumber = fcc.certificateNumber ?? (await nextCertificateNumber(year));
+    const isPmi = isPmiShippingInstructions(fcc.shippingInstructions);
+    const certificateNumber =
+      fcc.certificateNumber ??
+      (isPmi ? fcc.workOrder.code : await nextCertificateNumber(year));
     const verifyUrl = verificationUrl(certificateNumber);
     const signedAt = new Date();
 

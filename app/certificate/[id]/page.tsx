@@ -119,7 +119,13 @@ export default function CertificatePage({ params }: { params: { id: string } }) 
             <div className="flex items-center gap-2">
               <DownloadCertificateButton
                 targetRef={sheetRef}
-                filename={certificateFilename(wo.certificateNumber, wo.code, selectedTemplate)}
+                filename={certificateFilename(
+                  selectedTemplate === "pmi_crest" || selectedTemplate === "primon_logo"
+                    ? wo.code
+                    : wo.certificateNumber,
+                  wo.code,
+                  selectedTemplate
+                )}
                 label={
                   selectedTemplate === "pmi_crest"
                     ? "Download PMI (PMI Crest) PDF"

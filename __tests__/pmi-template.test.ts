@@ -1,17 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { certificateFilename } from "@/lib/download-certificate";
-
-function isPmiTemplate(si: {
-  certificateTemplate?: string | null;
-  consignee?: string | null;
-  consigneeAddress?: string | null;
-}): boolean {
-  return Boolean(
-    si.certificateTemplate === "pmi" ||
-      /phil+ip\s*morris|pmi/i.test(si.consignee || "") ||
-      /phil+ip\s*morris|pmi/i.test(si.consigneeAddress || "")
-  );
-}
+import { isPmiShippingInstructions as isPmiTemplate } from "@/lib/pmi";
 
 describe("PMI Template Detection & Filename Generation", () => {
   it("detects PMI when certificateTemplate is explicitly 'pmi'", () => {
