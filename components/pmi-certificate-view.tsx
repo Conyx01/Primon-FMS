@@ -26,7 +26,7 @@ function val(v: number | null | undefined): string {
 
 function Checkmark({ checked }: { checked: boolean }) {
   return (
-    <span className="inline-flex items-center justify-center font-bold font-mono text-[8.5px] mx-1">
+    <span className="inline-flex items-center justify-center font-bold font-mono text-[9.5px] mx-1">
       [{checked ? "X" : "\u00A0\u00A0"}]
     </span>
   );
@@ -102,7 +102,7 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
   return (
     <article
       ref={ref}
-      className="mx-auto w-[794px] max-w-full bg-white font-sans text-[8.5px] text-black shadow-md print:shadow-none p-8 leading-tight"
+      className="mx-auto w-[794px] max-w-full bg-white font-sans text-[9.5px] text-black shadow-md print:shadow-none p-8 leading-tight"
       style={{ fontFamily: "'Arial', sans-serif" }}
     >
       {/* ── HEADER ── */}
@@ -111,15 +111,15 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
           <>
             {/* PMI Crest variant: bold title centred, PMI SVG top-right */}
             <div className="text-center">
-              <h1 className="text-[13px] font-black uppercase tracking-wide text-black">
+              <h1 className="text-[14px] font-black uppercase tracking-wide text-black">
                 PMI-DESTINED TOBACCO FUMIGATION
               </h1>
-              <p className="text-[9px] text-gray-800 mt-0.5">
+              <p className="text-[10px] text-gray-800 mt-0.5">
                 (via Standard Operating Procedure - SOP, PME Method # 751)
               </p>
-              <div className="mt-2 text-[10px] font-bold">
+              <div className="mt-2 text-[11px] font-bold">
                 <span>CERTIFICATE NO. &nbsp;</span>
-                <span className="font-mono font-black text-black tracking-wider text-[11px]">
+                <span className="font-mono font-black text-black tracking-wider text-[12px]">
                   {certNumberDisplay}
                 </span>
               </div>
@@ -142,9 +142,9 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
               alt="Primon Enterprises Limited"
               className="h-20 w-auto object-contain"
             />
-            <div className="mt-1 text-[10px] font-bold">
+            <div className="mt-1 text-[11px] font-bold">
               <span>CERTIFICATE NO. &nbsp;</span>
-              <span className="font-mono font-black text-black tracking-wider text-[11px]">
+              <span className="font-mono font-black text-black tracking-wider text-[12px]">
                 {certNumberDisplay}
               </span>
             </div>
@@ -153,7 +153,7 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
       </div>
 
       {/* ── TABLE 1: PARTIES ── */}
-      <table className="w-full border-collapse border-2 border-black text-[8.5px] mb-2">
+      <table className="w-full border-collapse border-2 border-black text-[9.5px] mb-2">
         <thead>
           <tr className="bg-slate-100">
             <th className="w-[28%] border border-black">&nbsp;</th>
@@ -205,7 +205,7 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
 
       {/* ── SECTION 2: TOBACCO DESCRIPTION ── */}
       <div className="border-2 border-black p-2 mb-2">
-        <h2 className="text-[10px] font-black inline-block border-b border-black pb-0.5 mb-1">
+        <h2 className="text-[11px] font-black inline-block border-b border-black pb-0.5 mb-1">
           Tobacco Description
         </h2>
         <div className="grid grid-cols-[1fr_auto] gap-x-6">
@@ -253,7 +253,7 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
           </div>
 
           {/* Right Checklist: Infested with + PMI Identifiers */}
-          <div className="border-l-2 border-black pl-4 flex flex-col justify-center min-w-[210px] text-[8px]">
+          <div className="border-l-2 border-black pl-4 flex flex-col justify-center min-w-[210px] text-[9px]">
             <span className="font-bold block mb-0.5">Infested with:</span>
             <div className="space-y-0.5">
               <div>
@@ -275,7 +275,7 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
             </div>
 
             {/* PMI Identification Codes */}
-            <div className="mt-1 pt-1 border-t border-gray-300 space-y-0.5 text-[8px]">
+            <div className="mt-1 pt-1 border-t border-gray-300 space-y-0.5 text-[9px]">
               <div>
                 <span className="font-bold">HTS No. </span>
                 <span className="font-semibold text-black">{si.htsNo || "—"}</span>
@@ -306,7 +306,7 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
 
       {/* ── SECTION 3: FUMIGATION DESCRIPTION ── */}
       <div className="border-2 border-black p-2 mb-2 space-y-1">
-        <h2 className="text-[10px] font-black uppercase tracking-wide inline-block border-b border-black pb-0.5">
+        <h2 className="text-[11px] font-black uppercase tracking-wide inline-block border-b border-black pb-0.5">
           Fumigation Description
         </h2>
         <div>
@@ -393,12 +393,12 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
 
       {/* ── SECTION 4: FUMIGATION DATA & REFERENCE TABLE ── */}
       <div className="border-2 border-black p-2 mb-2">
-        <h2 className="text-[10px] font-black inline-block border-b border-black pb-0.5 mb-1">
+        <h2 className="text-[11px] font-black inline-block border-b border-black pb-0.5 mb-1">
           Fumigation data
         </h2>
 
         {/* Reference Table */}
-        <table className="w-full border-collapse border border-black text-[8px] mb-1.5 text-center">
+        <table className="w-full border-collapse border border-black text-[9px] mb-1.5 text-center">
           <thead>
             <tr className="bg-slate-100 font-bold">
               <th className="border border-black py-1 px-1 align-middle leading-normal">Tobacco Pest</th>
@@ -434,7 +434,7 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
         </table>
 
         {/* Regulatory notes */}
-        <div className="text-[7.5px] leading-tight space-y-0.5 mb-1.5 text-gray-900">
+        <div className="text-[8.5px] leading-tight space-y-0.5 mb-1.5 text-gray-900">
           <p>Gas reading must be taken at the centre of one case/bale, away from the fumigant placement, USING A PROBE.</p>
           <p>The first reading shall be made 6-12 hours after fumigant placement.</p>
           <p className="font-bold">
@@ -443,7 +443,7 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
         </div>
 
         {/* Telemetry Reading Table */}
-        <table className="w-full border-collapse border-2 border-black text-[8px] text-center">
+        <table className="w-full border-collapse border-2 border-black text-[9px] text-center">
           <thead>
             <tr className="bg-slate-100">
               <th className="border border-black py-1 px-1.5 text-left w-[26%] font-bold align-middle leading-normal">
@@ -509,10 +509,10 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
             </tr>
           </tbody>
         </table>
-        <span className="text-[7px] text-gray-700 block mt-0.5">*optional</span>
+        <span className="text-[8px] text-gray-700 block mt-0.5">*optional</span>
 
         {/* Comments Row */}
-        <div className="mt-1 pt-1 border-t border-gray-400 text-[8px]">
+        <div className="mt-1 pt-1 border-t border-gray-400 text-[9px]">
           <span className="font-bold">Comments: </span>
           <span className="text-gray-700">(For example, corrective actions made due to gas leaks, etc) &nbsp;</span>
           <span className="font-bold text-black">{wo.remarks || "—"}</span>
@@ -521,16 +521,16 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
 
       {/* ── SECTION 5: SIGNATURES (Strictly on 1 page!) ── */}
       <div className="border-2 border-black p-2 bg-white">
-        <h2 className="text-[10px] font-black inline-block border-b border-black pb-0.5 mb-0.5">
+        <h2 className="text-[11px] font-black inline-block border-b border-black pb-0.5 mb-0.5">
           Signatures:
         </h2>
-        <p className="text-[7.5px] text-gray-800 mb-2">
+        <p className="text-[8.5px] text-gray-800 mb-2">
           (Attesting the information above is correct, that the fumigation practices adhered to the consignees instructions and that all fumigant residues were removed from the consignment).
         </p>
 
         <div className="flex items-start justify-between gap-8 pt-1">
           {/* Supervising Fumigator */}
-          <div className="flex-1 text-[8.5px]">
+          <div className="flex-1 text-[9.5px]">
             <span className="font-extrabold uppercase tracking-wide text-gray-900 block">
               Supervising Fumigator
             </span>
@@ -544,53 +544,53 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
                 />
               )}
             </div>
-            <span className="mt-0.5 text-[7.5px] font-bold uppercase tracking-wider text-gray-700 block">
+            <span className="mt-0.5 text-[8px] font-bold uppercase tracking-wider text-gray-700 block">
               Signature
             </span>
 
             <div className="mt-2.5">
-              <span className="font-extrabold text-black block text-[9px]">
+              <span className="font-extrabold text-black block text-[10px]">
                 {sigFum?.signerName || "Prince Chiwalo"}
               </span>
-              <span className="text-[7.5px] font-bold uppercase tracking-wider text-gray-700 block">
+              <span className="text-[8px] font-bold uppercase tracking-wider text-gray-700 block">
                 Printed Name
               </span>
             </div>
 
             <div className="mt-2">
-              <span className="font-bold text-black block text-[8.5px]">
+              <span className="font-bold text-black block text-[9.5px]">
                 {certDate}
               </span>
-              <span className="text-[7.5px] font-bold uppercase tracking-wider text-gray-700 block">
+              <span className="text-[8px] font-bold uppercase tracking-wider text-gray-700 block">
                 Date
               </span>
             </div>
           </div>
 
           {/* For the Supplier */}
-          <div className="flex-1 text-[8.5px]">
+          <div className="flex-1 text-[9.5px]">
             <span className="font-extrabold uppercase tracking-wide text-gray-900 block">
               For the Supplier
             </span>
             <div className="relative mt-1 h-12 border-b-2 border-black"></div>
-            <span className="mt-0.5 text-[7.5px] font-bold uppercase tracking-wider text-gray-700 block">
+            <span className="mt-0.5 text-[8px] font-bold uppercase tracking-wider text-gray-700 block">
               Signature
             </span>
 
             <div className="mt-2.5">
-              <span className="font-extrabold text-black block text-[9px]">
+              <span className="font-extrabold text-black block text-[10px]">
                 {sigSup?.signerName || "—"}
               </span>
-              <span className="text-[7.5px] font-bold uppercase tracking-wider text-gray-700 block">
+              <span className="text-[8px] font-bold uppercase tracking-wider text-gray-700 block">
                 Printed Name
               </span>
             </div>
 
             <div className="mt-2">
-              <span className="font-bold text-black block text-[8.5px]">
+              <span className="font-bold text-black block text-[9.5px]">
                 {certDate}
               </span>
-              <span className="text-[7.5px] font-bold uppercase tracking-wider text-gray-700 block">
+              <span className="text-[8px] font-bold uppercase tracking-wider text-gray-700 block">
                 Date
               </span>
             </div>
@@ -607,7 +607,7 @@ export const PmiCertificateView = forwardRef<HTMLElement, Props>(function PmiCer
                 height={65}
                 className="rounded border border-black"
               />
-              <span className="text-[7px] font-extrabold text-black text-center mt-0.5 tracking-tight">
+              <span className="text-[8px] font-extrabold text-black text-center mt-0.5 tracking-tight">
                 Scan to verify
               </span>
             </div>
